@@ -7,3 +7,10 @@ projects/invoiceflow/data/processed/*
 !projects/invoiceflow/data/processed/processed-report.json
 projects/invoiceflow/data/review/*
 !projects/invoiceflow/data/review/review-report.json
+
+# AI agent projects: runtime output and secrets (drafts and index are regenerated when the code runs)
+.env
+projects/email-agent/code/bozze/
+projects/docs-chatbot/code/indice.json
+__pycache__/
+.venv/

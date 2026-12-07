@@ -1,0 +1,29 @@
+[
+  {
+    "numero_ordine": "ORD-2026-0412",
+    "email_cliente": "acquisti@hotelbellavista.it",
+    "data_ordine": "2026-11-26",
+    "prodotti": [{"codice": "SC-300", "quantita": 6}],
+    "stato": "in ritardo",
+    "dettaglio_stato": "Spedito il 2026-11-27. Fermo al deposito del corriere di Bologna per un errore di smistamento. Il corriere ha già aperto una pratica (n. BRT-88231).",
+    "consegna_prevista": "2026-12-09"
+  },
+  {
+    "numero_ordine": "ORD-2026-0377",
+    "email_cliente": "acquisti@hotelbellavista.it",
+    "data_ordine": "2026-09-10",
+    "prodotti": [{"codice": "VT-100", "quantita": 12}],
+    "stato": "consegnato in ritardo",
+    "dettaglio_stato": "Consegnato con 6 giorni di ritardo. Reclamo aperto, gestito da Anna.",
+    "consegna_prevista": "2026-09-15"
+  },
+  {
+    "numero_ordine": "ORD-2026-0398",
+    "email_cliente": "marco.rossi@ferramentarossi.it",
+    "data_ordine": "2026-11-03",
+    "prodotti": [{"codice": "PN-010", "quantita": 50}],
+    "stato": "consegnato",
+    "dettaglio_stato": "Consegnato regolarmente il 2026-11-04.",
+    "consegna_prevista": "2026-11-04"
+  }
+]

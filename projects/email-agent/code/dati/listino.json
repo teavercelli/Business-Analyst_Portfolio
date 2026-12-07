@@ -1,0 +1,7 @@
+[
+  {"codice": "VT-100", "nome": "Vernice per esterni bianca 10L", "prezzo_euro_iva_esclusa": 89.0, "aliquota_iva": 22, "disponibili": 40, "consegna_giorni_lavorativi": 2},
+  {"codice": "VT-200", "nome": "Vernice per interni lavabile 14L", "prezzo_euro_iva_esclusa": 64.5, "aliquota_iva": 22, "disponibili": 0, "consegna_giorni_lavorativi": 10},
+  {"codice": "TR-050", "nome": "Trapano avvitatore 18V", "prezzo_euro_iva_esclusa": 129.0, "aliquota_iva": 22, "disponibili": 12, "consegna_giorni_lavorativi": 2},
+  {"codice": "SC-300", "nome": "Scala in alluminio 3 gradini", "prezzo_euro_iva_esclusa": 45.0, "aliquota_iva": 22, "disponibili": 25, "consegna_giorni_lavorativi": 3},
+  {"codice": "PN-010", "nome": "Pennello professionale 10cm", "prezzo_euro_iva_esclusa": 7.9, "aliquota_iva": 22, "disponibili": 300, "consegna_giorni_lavorativi": 1}
+]

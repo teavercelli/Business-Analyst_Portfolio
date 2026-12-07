@@ -1,0 +1,4 @@
+email,nome,azienda,tipo,sconto_percentuale,note
+marco.rossi@ferramentarossi.it,Marco Rossi,Ferramenta Rossi Srl,cliente abituale,10,Paga sempre puntuale. Preferisce consegna il martedì.
+giulia.bianchi@edilbianchi.com,Giulia Bianchi,Edil Bianchi,cliente nuovo,0,Primo ordine a ottobre 2026.
+acquisti@hotelbellavista.it,Luca Verdi,Hotel Bellavista,cliente abituale,5,"Reclamo aperto su consegna di settembre, gestito da Anna."

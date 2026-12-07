@@ -1,0 +1,26 @@
+[
+  {
+    "email": "marco.rossi@ferramentarossi.it",
+    "nome": "Marco Rossi",
+    "azienda": "Ferramenta Rossi Srl",
+    "tipo": "cliente abituale",
+    "sconto_percentuale": 10,
+    "note": "Paga sempre puntuale. Preferisce consegna il martedì."
+  },
+  {
+    "email": "giulia.bianchi@edilbianchi.com",
+    "nome": "Giulia Bianchi",
+    "azienda": "Edil Bianchi",
+    "tipo": "cliente nuovo",
+    "sconto_percentuale": 0,
+    "note": "Primo ordine a ottobre 2026."
+  },
+  {
+    "email": "acquisti@hotelbellavista.it",
+    "nome": "Luca Verdi",
+    "azienda": "Hotel Bellavista",
+    "tipo": "cliente abituale",
+    "sconto_percentuale": 5,
+    "note": "Reclamo aperto su consegna di settembre, gestito da Anna."
+  }
+]

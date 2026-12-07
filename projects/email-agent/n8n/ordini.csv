@@ -1,0 +1,4 @@
+numero_ordine,email_cliente,data_ordine,prodotti,stato,dettaglio_stato,consegna_prevista
+ORD-2026-0412,acquisti@hotelbellavista.it,2026-11-26,SC-300 x 6,in ritardo,"Spedito il 2026-11-27. Fermo al deposito del corriere di Bologna per un errore di smistamento. Il corriere ha già aperto una pratica (n. BRT-88231).",2026-12-09
+ORD-2026-0377,acquisti@hotelbellavista.it,2026-09-10,VT-100 x 12,consegnato in ritardo,"Consegnato con 6 giorni di ritardo. Reclamo aperto, gestito da Anna.",2026-09-15
+ORD-2026-0398,marco.rossi@ferramentarossi.it,2026-11-03,PN-010 x 50,consegnato,Consegnato regolarmente il 2026-11-04.,2026-11-04
